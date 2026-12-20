@@ -13,7 +13,7 @@ to `/output/entry.txt`.
 
 > I ate the corner of your left shoe, not the right. I'm not a monster. The right one is for emergencies.
 
-Character count: **103** (single line, pure ASCII, no trailing newline).
+Character count: **103 / 160** (single line, pure ASCII, no trailing newline).
 
 ## Run it
 
