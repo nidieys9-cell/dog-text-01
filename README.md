@@ -11,9 +11,9 @@ to `/output/entry.txt`.
 
 ## The text
 
-> I only ate the corner of your left shoe, not the right, because I'm not a monster. The right one is for emergencies.
+> I ate the corner of your left shoe, not the right. I'm not a monster. The right one is for emergencies.
 
-Character count: **116** (single line, pure ASCII, no trailing newline).
+Character count: **103** (single line, pure ASCII, no trailing newline).
 
 ## Run it
 

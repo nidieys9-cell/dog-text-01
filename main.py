@@ -15,8 +15,8 @@ import tempfile
 from pathlib import Path
 
 TEXT = (
-    "I only ate the corner of your left shoe, not the right, because "
-    "I'm not a monster. The right one is for emergencies."
+    "I ate the corner of your left shoe, not the right. I'm not a "
+    "monster. The right one is for emergencies."
 )
 
 MAX_LENGTH = 160
